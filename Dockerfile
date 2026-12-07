@@ -11,7 +11,7 @@ FROM gcr.io/distroless/cc-debian12
 WORKDIR /app
 
 # Copy the binary from the builder stage
-COPY --from=builder /app/target/release/calendar_app /app/calendar_app
+COPY --from=builder /app/target/release/pass3_calendar_website /app/pass3_calendar_website
 # Copy the frontend assets
 COPY index.html /app/
 COPY events.json /app/
@@ -20,4 +20,4 @@ COPY events.json /app/
 EXPOSE 80
 
 # Run binary
-CMD ["./calendar_app"]
+CMD ["./pass3_calendar_website"]
